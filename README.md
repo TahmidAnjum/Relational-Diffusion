@@ -1,6 +1,6 @@
 # Predicated Diffusion: Predicate Logic-Based Attention Guidance for Text-to-Image Diffusion Models
 
-This code was built by modifying the official implementation of [Chefer et al., "Attend-and-Excite: Attention-Based Semantic Guidance for Text-to-Image Diffusion Models," SIGGRAPH, 2023.](https://github.com/yuval-alaluf/Attend-and-Excite)
+This code was built by modifying the official implementation of [Chefer et al., "Attend-and-Excite: Attention-Based Semantic Guidance for Text-to-Image Diffusion Models," SIGGRAPH, 2023.](https://github.com/yuval-alaluf/Attend-and-Excite) and Sueyoshi et al., "Predicated Diffusion: Predicate Logic-Based Attention Guidance for Text-to-Image Diffusion Models", CVPR, 2024.
 
 ## Usage
 
@@ -21,3 +21,4 @@ For Experiment (iii), to generate the image of "a frog wearing a hat," run
 ```sh
 python run.py --prompt "A frog wearing a hat" --attention_corr_indices [] --attention_exist_indices [2,5] --attention_leak_indices [] --attention_possession_indices [2,5]
 ```
+
